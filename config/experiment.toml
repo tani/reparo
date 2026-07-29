@@ -1,0 +1,38 @@
+[experiment]
+seed = 20260729
+model_id = "jhu-clsp/mmBERT-base"
+model_revision = "c5955035435e2bf121cde7f3c8863ef52ff35d82"
+flores_id = "facebook/flores"
+flores_revision = "71abf77d8b7beb5cfef59898d6b24d92ab7654fc"
+flores_split = "devtest"
+max_sequence_length = 8192
+max_single_mask_batch = 512
+max_curve_targets = 4096
+microbatch_max_positions = 524288
+single_shard_rows = 25
+bootstrap_samples = 2000
+bootstrap_seed = 20260729
+stanza_version = "1.14.0"
+stanza_resources_revision = "f2976f2de7509a59c964c23fccbda2ec5d0852e3"
+wals_url = "https://zenodo.org/records/21389919/files/cldf-datasets/wals-v2020.5.zip?download=1"
+wals_md5 = "10fa3a351ca94811b9a317ee435947b1"
+wals_doi = "10.5281/zenodo.21389919"
+
+[runtime]
+dtype = "bfloat16"
+attn_implementation = "eager"
+compile = true
+compile_fullgraph = true
+compile_mode = "reduce-overhead"
+flash_sdp = false
+mem_efficient_sdp = false
+cudnn_sdp = false
+math_sdp = true
+
+[deletion]
+proportions = [0.10, 0.20, 0.30, 0.40, 0.50]
+replicates = [0, 1, 2, 3, 4]
+
+[typology]
+primary_features = ["20A", "21A", "22A", "23A", "26A", "49A", "51A", "69A", "81A", "85A"]
+secondary_features = ["86A", "87A", "89A", "90A"]

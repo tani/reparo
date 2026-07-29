@@ -1,0 +1,7 @@
+[profiles.phase1]
+languages = ["jpn_Jpan", "eng_Latn", "zho_Hans", "deu_Latn", "fra_Latn"]
+limit = 100
+
+[profiles.full]
+languages = ["eng_Latn", "deu_Latn", "fra_Latn", "spa_Latn", "rus_Cyrl", "ukr_Cyrl", "ell_Grek", "hye_Armn", "kat_Geor", "hin_Deva", "ben_Beng", "mar_Deva", "urd_Arab", "pes_Arab", "tam_Taml", "tel_Telu", "mal_Mlym", "jpn_Jpan", "zho_Hans", "kor_Hang", "vie_Latn", "tha_Thai", "mya_Mymr", "ind_Latn", "jav_Latn", "tur_Latn", "fin_Latn", "hun_Latn", "est_Latn", "eus_Latn", "swh_Latn", "yor_Latn", "hau_Latn", "ibo_Latn", "amh_Ethi", "som_Latn", "zul_Latn", "xho_Latn", "arb_Arab", "heb_Hebr"]
+limit = 1012
