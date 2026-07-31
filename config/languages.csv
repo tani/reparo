@@ -1,41 +1,205 @@
-order,flores_code,display_name,iso639_3,script,wals_id,wals_name,glottocode,mapping_basis,mapping_note,stanza_lang,pos_supported,wals_family,wals_genus,wals_macroarea,wals_latitude,wals_longitude
-1,eng_Latn,English,eng,Latin,eng,English,stan1293,iso_unique,,en,true,Indo-European,Germanic,Eurasia,52,0
-2,deu_Latn,German,deu,Latin,ger,German,stan1295,iso_standard_selection,ISO deu has multiple WALS candidates; selected German,de,true,Indo-European,Germanic,Eurasia,52,10
-3,fra_Latn,French,fra,Latin,fre,French,stan1290,iso_unique,,fr,true,Indo-European,Romance,Eurasia,48,2
-4,spa_Latn,Spanish,spa,Latin,spa,Spanish,stan1288,iso_standard_selection,ISO spa has multiple WALS candidates; selected Spanish,es,true,Indo-European,Romance,Eurasia,40,-4
-5,rus_Cyrl,Russian,rus,Cyrillic,rus,Russian,russ1263,iso_unique,,ru,true,Indo-European,Slavic,Eurasia,56,38
-6,ukr_Cyrl,Ukrainian,ukr,Cyrillic,ukr,Ukrainian,ukra1253,iso_unique,,uk,true,Indo-European,Slavic,Eurasia,49,33
-7,ell_Grek,Greek,ell,Greek,grk,Greek (Modern),mode1248,iso_standard_selection,ISO ell has multiple WALS candidates; selected Modern Greek,el,true,Indo-European,Greek,Eurasia,39,22
-8,hye_Armn,Armenian,hye,Armenian,arm,Armenian (Eastern),nucl1235,iso_standard_selection,ISO hye has multiple WALS candidates; selected Eastern Armenian,hy,true,Indo-European,Armenian,Eurasia,40,45
-9,kat_Geor,Georgian,kat,Georgian,geo,Georgian,nucl1302,iso_unique,,ka,true,Kartvelian,Kartvelian,Eurasia,42,44
-10,hin_Deva,Hindi,hin,Devanagari,hin,Hindi,hind1269,iso_unique,,hi,true,Indo-European,Indic,Eurasia,25,77
-11,ben_Beng,Bengali,ben,Bengali,ben,Bengali,beng1280,iso_unique,,false,Indo-European,Indic,Eurasia,24,90
-12,mar_Deva,Marathi,mar,Devanagari,mhi,Marathi,mara1378,iso_unique,,mr,true,Indo-European,Indic,Eurasia,19,76
-13,urd_Arab,Urdu,urd,Arabic,urd,Urdu,urdu1245,iso_unique,,ur,true,Indo-European,Indic,Eurasia,25,67
-14,pes_Arab,Persian,pes,Arabic,prs,Persian,west2369,iso_unique,,fa,true,Indo-European,Iranian,Eurasia,32,54
-15,tam_Taml,Tamil,tam,Tamil,tml,Tamil,tami1289,iso_standard_selection,ISO tam has multiple WALS candidates; selected Tamil,ta,true,Dravidian,Dravidian,Eurasia,11,78.5
-16,tel_Telu,Telugu,tel,Telugu,tel,Telugu,telu1262,iso_unique,,te,true,Dravidian,Dravidian,Eurasia,16,79
-17,mal_Mlym,Malayalam,mal,Malayalam,mym,Malayalam,mala1464,iso_unique,,false,Dravidian,Dravidian,Eurasia,10,76.5
-18,jpn_Jpan,Japanese,jpn,Japanese,jpn,Japanese,nucl1643,iso_unique,,ja,true,Japanese,Japanese,Eurasia,37,140
-19,zho_Hans,Chinese,zho,Han,mnd,Mandarin,mand1415,manual_variety_proxy,FLORES Chinese is represented by WALS Mandarin cmn,zh-hans,true,Sino-Tibetan,Chinese,Eurasia,34,110
-20,kor_Hang,Korean,kor,Hangul,kor,Korean,kore1280,iso_unique,,ko,true,Korean,Korean,Eurasia,37.5,128
-21,vie_Latn,Vietnamese,vie,Latin,vie,Vietnamese,viet1252,iso_unique,,vi,true,Austro-Asiatic,Vietic,Eurasia,10.5,106.5
-22,tha_Thai,Thai,tha,Thai,tha,Thai,thai1261,iso_unique,,th,true,Tai-Kadai,Kam-Tai,Eurasia,16,101
-23,mya_Mymr,Burmese,mya,Myanmar,brm,Burmese,nucl1310,iso_unique,,false,Sino-Tibetan,Burmese-Lolo,Eurasia,21,96
-24,ind_Latn,Indonesian,ind,Latin,ind,Indonesian,stin1234,iso_standard_selection,ISO ind has multiple WALS candidates; selected Indonesian,id,true,Austronesian,Malayo-Sumbawan,Papunesia,0,106
-25,jav_Latn,Javanese,jav,Latin,jav,Javanese,java1254,iso_unique,,false,Austronesian,Javanese,Papunesia,-7,111
-26,tur_Latn,Turkish,tur,Latin,tur,Turkish,nucl1301,iso_unique,,tr,true,Altaic,Turkic,Eurasia,39,35
-27,fin_Latn,Finnish,fin,Latin,fin,Finnish,finn1318,iso_unique,,fi,true,Uralic,Finnic,Eurasia,62,25
-28,hun_Latn,Hungarian,hun,Latin,hun,Hungarian,hung1274,iso_unique,,hu,true,Uralic,Ugric,Eurasia,47,20
-29,est_Latn,Estonian,est,Latin,est,Estonian,esto1258,iso_unique,,et,true,Uralic,Finnic,Eurasia,59,26
-30,eus_Latn,Basque,eus,Latin,bsq,Basque,basq1248,iso_standard_selection,ISO eus has multiple WALS candidates; selected Basque,eu,true,Basque,Basque,Eurasia,43,-3
-31,swh_Latn,Swahili,swh,Latin,swa,Swahili,swah1253,iso_unique,,false,Niger-Congo,Bantu,Africa,-6.5,39
-32,yor_Latn,Yoruba,yor,Latin,yor,Yoruba,yoru1245,iso_unique,,false,Niger-Congo,Defoid,Africa,8,4.33333333333
-33,hau_Latn,Hausa,hau,Latin,hau,Hausa,haus1257,iso_unique,,false,Afro-Asiatic,West Chadic,Africa,12,7
-34,ibo_Latn,Igbo,ibo,Latin,igb,Igbo,nucl1417,iso_unique,,false,Niger-Congo,Igboid,Africa,6,7.33333333333
-35,amh_Ethi,Amharic,amh,Ethiopic,amh,Amharic,amha1245,iso_unique,,false,Afro-Asiatic,Semitic,Africa,10,38
-36,som_Latn,Somali,som,Latin,som,Somali,soma1255,iso_unique,,false,Afro-Asiatic,Lowland East Cushitic,Africa,3,45
-37,zul_Latn,Zulu,zul,Latin,zul,Zulu,zulu1248,iso_standard_selection,ISO zul has multiple WALS candidates; selected Zulu,false,Niger-Congo,Bantu,Africa,-30,30
-38,xho_Latn,Xhosa,xho,Latin,xho,Xhosa,xhos1239,iso_unique,,false,Niger-Congo,Bantu,Africa,-32,27
-39,arb_Arab,Modern Standard Arabic,arb,Arabic,ams,Arabic (Modern Standard),stan1318,iso_unique,,ar,true,Afro-Asiatic,Semitic,Eurasia,25,42
-40,heb_Hebr,Modern Hebrew,heb,Hebrew,heb,Hebrew (Modern),hebr1245,iso_standard_selection,ISO heb has multiple WALS candidates; selected Modern Hebrew,he,true,Afro-Asiatic,Semitic,Eurasia,31.5,34.8333333333
+order,flores_code,display_name,iso639_3,script,wals_id,wals_name,glottocode,mapping_basis,mapping_note,wals_family,wals_genus,wals_macroarea,wals_latitude,wals_longitude
+1,ace_Arab,Acehnese (Arabic script),ace,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+2,ace_Latn,Acehnese (Latin script),ace,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+3,acm_Arab,Mesopotamian Arabic,acm,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+4,acq_Arab,Ta’izzi-Adeni Arabic,acq,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+5,aeb_Arab,Tunisian Arabic,aeb,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+6,afr_Latn,Afrikaans,afr,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+7,ajp_Arab,South Levantine Arabic,ajp,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+8,aka_Latn,Akan,aka,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+9,amh_Ethi,Amharic,amh,Ethiopic,amh,Amharic,amha1245,iso_unique,,Semitic,Africa,10,38,
+10,apc_Arab,North Levantine Arabic,apc,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+11,arb_Arab,Modern Standard Arabic,arb,Arabic,ams,Arabic (Modern Standard),stan1318,iso_unique,,Afro-Asiatic,Semitic,Eurasia,25,42
+12,arb_Latn,Modern Standard Arabic (Romanized),arb,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+13,ars_Arab,Najdi Arabic,ars,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+14,ary_Arab,Moroccan Arabic,ary,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+15,arz_Arab,Egyptian Arabic,arz,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+16,asm_Beng,Assamese,asm,Bengali,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+17,ast_Latn,Asturian,ast,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+18,awa_Deva,Awadhi,awa,Devanagari,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+19,ayr_Latn,Central Aymara,ayr,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+20,azb_Arab,South Azerbaijani,azb,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+21,azj_Latn,North Azerbaijani,azj,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+22,bak_Cyrl,Bashkir,bak,Cyrillic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+23,bam_Latn,Bambara,bam,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+24,ban_Latn,Balinese,ban,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+25,bel_Cyrl,Belarusian,bel,Cyrillic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+26,bem_Latn,Bemba,bem,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+27,ben_Beng,Bengali,ben,Bengali,ben,Bengali,beng1280,iso_unique,,Indic,Eurasia,24,90,
+28,bho_Deva,Bhojpuri,bho,Devanagari,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+29,bjn_Arab,Banjar (Arabic script),bjn,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+30,bjn_Latn,Banjar (Latin script),bjn,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+31,bod_Tibt,Standard Tibetan,bod,Tibetan,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+32,bos_Latn,Bosnian,bos,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+33,bug_Latn,Buginese,bug,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+34,bul_Cyrl,Bulgarian,bul,Cyrillic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+35,cat_Latn,Catalan,cat,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+36,ceb_Latn,Cebuano,ceb,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+37,ces_Latn,Czech,ces,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+38,cjk_Latn,Chokwe,cjk,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+39,ckb_Arab,Central Kurdish,ckb,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+40,crh_Latn,Crimean Tatar,crh,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+41,cym_Latn,Welsh,cym,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+42,dan_Latn,Danish,dan,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+43,deu_Latn,German,deu,Latin,ger,German,stan1295,iso_standard_selection,ISO deu has multiple WALS candidates; selected German,Indo-European,Germanic,Eurasia,52,10
+44,dik_Latn,Southwestern Dinka,dik,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+45,dyu_Latn,Dyula,dyu,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+46,dzo_Tibt,Dzongkha,dzo,Tibetan,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+47,ell_Grek,Greek,ell,Greek,grk,Greek (Modern),mode1248,iso_standard_selection,ISO ell has multiple WALS candidates; selected Modern Greek,Indo-European,Greek,Eurasia,39,22
+48,eng_Latn,English,eng,Latin,eng,English,stan1293,iso_unique,,Indo-European,Germanic,Eurasia,52,0
+49,epo_Latn,Esperanto,epo,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+50,est_Latn,Estonian,est,Latin,est,Estonian,esto1258,iso_unique,,Uralic,Finnic,Eurasia,59,26
+51,eus_Latn,Basque,eus,Latin,bsq,Basque,basq1248,iso_standard_selection,ISO eus has multiple WALS candidates; selected Basque,Basque,Basque,Eurasia,43,-3
+52,ewe_Latn,Ewe,ewe,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+53,fao_Latn,Faroese,fao,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+54,fij_Latn,Fijian,fij,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+55,fin_Latn,Finnish,fin,Latin,fin,Finnish,finn1318,iso_unique,,Uralic,Finnic,Eurasia,62,25
+56,fon_Latn,Fon,fon,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+57,fra_Latn,French,fra,Latin,fre,French,stan1290,iso_unique,,Indo-European,Romance,Eurasia,48,2
+58,fur_Latn,Friulian,fur,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+59,fuv_Latn,Nigerian Fulfulde,fuv,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+60,gla_Latn,Scottish Gaelic,gla,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+61,gle_Latn,Irish,gle,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+62,glg_Latn,Galician,glg,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+63,grn_Latn,Guarani,grn,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+64,guj_Gujr,Gujarati,guj,Gujarati,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+65,hat_Latn,Haitian Creole,hat,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+66,hau_Latn,Hausa,hau,Latin,hau,Hausa,haus1257,iso_unique,,West Chadic,Africa,12,7,
+67,heb_Hebr,Modern Hebrew,heb,Hebrew,heb,Hebrew (Modern),hebr1245,iso_standard_selection,ISO heb has multiple WALS candidates; selected Modern Hebrew,Afro-Asiatic,Semitic,Eurasia,31.5,34.8333333333
+68,hin_Deva,Hindi,hin,Devanagari,hin,Hindi,hind1269,iso_unique,,Indo-European,Indic,Eurasia,25,77
+69,hne_Deva,Chhattisgarhi,hne,Devanagari,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+70,hrv_Latn,Croatian,hrv,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+71,hun_Latn,Hungarian,hun,Latin,hun,Hungarian,hung1274,iso_unique,,Uralic,Ugric,Eurasia,47,20
+72,hye_Armn,Armenian,hye,Armenian,arm,Armenian (Eastern),nucl1235,iso_standard_selection,ISO hye has multiple WALS candidates; selected Eastern Armenian,Indo-European,Armenian,Eurasia,40,45
+73,ibo_Latn,Igbo,ibo,Latin,igb,Igbo,nucl1417,iso_unique,,Igboid,Africa,6,7.33333333333,
+74,ilo_Latn,Ilocano,ilo,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+75,ind_Latn,Indonesian,ind,Latin,ind,Indonesian,stin1234,iso_standard_selection,ISO ind has multiple WALS candidates; selected Indonesian,Austronesian,Malayo-Sumbawan,Papunesia,0,106
+76,isl_Latn,Icelandic,isl,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+77,ita_Latn,Italian,ita,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+78,jav_Latn,Javanese,jav,Latin,jav,Javanese,java1254,iso_unique,,Javanese,Papunesia,-7,111,
+79,jpn_Jpan,Japanese,jpn,Japanese,jpn,Japanese,nucl1643,iso_unique,,Japanese,Japanese,Eurasia,37,140
+80,kab_Latn,Kabyle,kab,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+81,kac_Latn,Jingpho,kac,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+82,kam_Latn,Kamba,kam,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+83,kan_Knda,Kannada,kan,Kannada,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+84,kas_Arab,Kashmiri (Arabic script),kas,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+85,kas_Deva,Kashmiri (Devanagari script),kas,Devanagari,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+86,kat_Geor,Georgian,kat,Georgian,geo,Georgian,nucl1302,iso_unique,,Kartvelian,Kartvelian,Eurasia,42,44
+87,knc_Arab,Central Kanuri (Arabic script),knc,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+88,knc_Latn,Central Kanuri (Latin script),knc,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+89,kaz_Cyrl,Kazakh,kaz,Cyrillic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+90,kbp_Latn,Kabiyè,kbp,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+91,kea_Latn,Kabuverdianu,kea,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+92,khm_Khmr,Khmer,khm,Khmer,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+93,kik_Latn,Kikuyu,kik,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+94,kin_Latn,Kinyarwanda,kin,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+95,kir_Cyrl,Kyrgyz,kir,Cyrillic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+96,kmb_Latn,Kimbundu,kmb,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+97,kmr_Latn,Northern Kurdish,kmr,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+98,kon_Latn,Kikongo,kon,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+99,kor_Hang,Korean,kor,Hangul,kor,Korean,kore1280,iso_unique,,Korean,Korean,Eurasia,37.5,128
+100,lao_Laoo,Lao,lao,Lao,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+101,lij_Latn,Ligurian,lij,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+102,lim_Latn,Limburgish,lim,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+103,lin_Latn,Lingala,lin,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+104,lit_Latn,Lithuanian,lit,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+105,lmo_Latn,Lombard,lmo,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+106,ltg_Latn,Latgalian,ltg,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+107,ltz_Latn,Luxembourgish,ltz,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+108,lua_Latn,Luba-Kasai,lua,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+109,lug_Latn,Ganda,lug,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+110,luo_Latn,Luo,luo,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+111,lus_Latn,Mizo,lus,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+112,lvs_Latn,Standard Latvian,lvs,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+113,mag_Deva,Magahi,mag,Devanagari,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+114,mai_Deva,Maithili,mai,Devanagari,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+115,mal_Mlym,Malayalam,mal,Malayalam,mym,Malayalam,mala1464,iso_unique,,Dravidian,Eurasia,10,76.5,
+116,mar_Deva,Marathi,mar,Devanagari,mhi,Marathi,mara1378,iso_unique,,Indo-European,Indic,Eurasia,19,76
+117,min_Arab,Minangkabau (Arabic script),min,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+118,min_Latn,Minangkabau (Latin script),min,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+119,mkd_Cyrl,Macedonian,mkd,Cyrillic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+120,plt_Latn,Plateau Malagasy,plt,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+121,mlt_Latn,Maltese,mlt,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+122,mni_Beng,Meitei (Bengali script),mni,Bengali,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+123,khk_Cyrl,Halh Mongolian,khk,Cyrillic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+124,mos_Latn,Mossi,mos,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+125,mri_Latn,Maori,mri,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+126,mya_Mymr,Burmese,mya,Myanmar,brm,Burmese,nucl1310,iso_unique,,Burmese-Lolo,Eurasia,21,96,
+127,nld_Latn,Dutch,nld,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+128,nno_Latn,Norwegian Nynorsk,nno,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+129,nob_Latn,Norwegian Bokmål,nob,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+130,npi_Deva,Nepali,npi,Devanagari,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+131,nso_Latn,Northern Sotho,nso,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+132,nus_Latn,Nuer,nus,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+133,nya_Latn,Nyanja,nya,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+134,oci_Latn,Occitan,oci,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+135,gaz_Latn,West Central Oromo,gaz,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+136,ory_Orya,Odia,ory,Odia,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+137,pag_Latn,Pangasinan,pag,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+138,pan_Guru,Eastern Panjabi,pan,Guru,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+139,pap_Latn,Papiamento,pap,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+140,pes_Arab,Persian,pes,Arabic,prs,Persian,west2369,iso_unique,,Indo-European,Iranian,Eurasia,32,54
+141,pol_Latn,Polish,pol,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+142,por_Latn,Portuguese,por,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+143,prs_Arab,Dari,prs,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+144,pbt_Arab,Southern Pashto,pbt,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+145,quy_Latn,Ayacucho Quechua,quy,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+146,ron_Latn,Romanian,ron,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+147,run_Latn,Rundi,run,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+148,rus_Cyrl,Russian,rus,Cyrillic,rus,Russian,russ1263,iso_unique,,Indo-European,Slavic,Eurasia,56,38
+149,sag_Latn,Sango,sag,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+150,san_Deva,Sanskrit,san,Devanagari,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+151,sat_Olck,Santali,sat,Ol Chiki,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+152,scn_Latn,Sicilian,scn,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+153,shn_Mymr,Shan,shn,Myanmar,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+154,sin_Sinh,Sinhala,sin,Sinhala,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+155,slk_Latn,Slovak,slk,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+156,slv_Latn,Slovenian,slv,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+157,smo_Latn,Samoan,smo,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+158,sna_Latn,Shona,sna,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+159,snd_Arab,Sindhi,snd,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+160,som_Latn,Somali,som,Latin,som,Somali,soma1255,iso_unique,,Lowland East Cushitic,Africa,3,45,
+161,sot_Latn,Southern Sotho,sot,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+162,spa_Latn,Spanish,spa,Latin,spa,Spanish,stan1288,iso_standard_selection,ISO spa has multiple WALS candidates; selected Spanish,Indo-European,Romance,Eurasia,40,-4
+163,als_Latn,Tosk Albanian,als,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+164,srd_Latn,Sardinian,srd,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+165,srp_Cyrl,Serbian,srp,Cyrillic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+166,ssw_Latn,Swati,ssw,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+167,sun_Latn,Sundanese,sun,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+168,swe_Latn,Swedish,swe,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+169,swh_Latn,Swahili,swh,Latin,swa,Swahili,swah1253,iso_unique,,Bantu,Africa,-6.5,39,
+170,szl_Latn,Silesian,szl,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+171,tam_Taml,Tamil,tam,Tamil,tml,Tamil,tami1289,iso_standard_selection,ISO tam has multiple WALS candidates; selected Tamil,Dravidian,Dravidian,Eurasia,11,78.5
+172,tat_Cyrl,Tatar,tat,Cyrillic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+173,tel_Telu,Telugu,tel,Telugu,tel,Telugu,telu1262,iso_unique,,Dravidian,Dravidian,Eurasia,16,79
+174,tgk_Cyrl,Tajik,tgk,Cyrillic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+175,tgl_Latn,Tagalog,tgl,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+176,tha_Thai,Thai,tha,Thai,tha,Thai,thai1261,iso_unique,,Tai-Kadai,Kam-Tai,Eurasia,16,101
+177,tir_Ethi,Tigrinya,tir,Ethiopic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+178,taq_Latn,Tamasheq (Latin script),taq,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+179,taq_Tfng,Tamasheq (Tifinagh script),taq,Tifinagh,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+180,tpi_Latn,Tok Pisin,tpi,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+181,tsn_Latn,Tswana,tsn,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+182,tso_Latn,Tsonga,tso,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+183,tuk_Latn,Turkmen,tuk,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+184,tum_Latn,Tumbuka,tum,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+185,tur_Latn,Turkish,tur,Latin,tur,Turkish,nucl1301,iso_unique,,Altaic,Turkic,Eurasia,39,35
+186,twi_Latn,Twi,twi,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+187,tzm_Tfng,Central Atlas Tamazight,tzm,Tifinagh,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+188,uig_Arab,Uyghur,uig,Arabic,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+189,ukr_Cyrl,Ukrainian,ukr,Cyrillic,ukr,Ukrainian,ukra1253,iso_unique,,Indo-European,Slavic,Eurasia,49,33
+190,umb_Latn,Umbundu,umb,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+191,urd_Arab,Urdu,urd,Arabic,urd,Urdu,urdu1245,iso_unique,,Indo-European,Indic,Eurasia,25,67
+192,uzn_Latn,Northern Uzbek,uzn,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+193,vec_Latn,Venetian,vec,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+194,vie_Latn,Vietnamese,vie,Latin,vie,Vietnamese,viet1252,iso_unique,,Austro-Asiatic,Vietic,Eurasia,10.5,106.5
+195,war_Latn,Waray,war,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+196,wol_Latn,Wolof,wol,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+197,xho_Latn,Xhosa,xho,Latin,xho,Xhosa,xhos1239,iso_unique,,Bantu,Africa,-32,27,
+198,ydd_Hebr,Eastern Yiddish,ydd,Hebrew,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+199,yor_Latn,Yoruba,yor,Latin,yor,Yoruba,yoru1245,iso_unique,,Defoid,Africa,8,4.33333333333,
+200,yue_Hant,Yue Chinese,yue,Han Traditional,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+201,zho_Hans,Chinese,zho,Han,mnd,Mandarin,mand1415,manual_variety_proxy,FLORES Chinese is represented by WALS Mandarin cmn,Sino-Tibetan,Chinese,Eurasia,34,110
+202,zho_Hant,Chinese (Traditional),zho,Han Traditional,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+203,zsm_Latn,Standard Malay,zsm,Latin,,,,no_wals_mapping,No frozen WALS reference variety.,,,,,
+204,zul_Latn,Zulu,zul,Latin,zul,Zulu,zulu1248,iso_standard_selection,ISO zul has multiple WALS candidates; selected Zulu,Bantu,Africa,-30,30,

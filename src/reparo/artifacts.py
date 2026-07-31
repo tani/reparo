@@ -49,41 +49,6 @@ CURVE_SCHEMA = pa.schema(
         ("nll_bits", pa.float64()),
     ]
 )
-POS_LABEL_SCHEMA = pa.schema(
-    [
-        ("run_id", pa.string()),
-        ("profile", pa.string()),
-        ("config_sha256", pa.string()),
-        ("flores_id", pa.int32()),
-        ("language", pa.string()),
-        ("token_index", pa.int32()),
-        ("char_start", pa.int32()),
-        ("char_end", pa.int32()),
-        ("stanza_word_index", pa.int32()),
-        ("stanza_word_start", pa.int32()),
-        ("stanza_word_end", pa.int32()),
-        ("upos", pa.string()),
-        ("group", pa.string()),
-    ]
-)
-POS_AUDIT_SCHEMA = pa.schema(
-    [
-        ("run_id", pa.string()),
-        ("profile", pa.string()),
-        ("config_sha256", pa.string()),
-        ("flores_id", pa.int32()),
-        ("language", pa.string()),
-        ("status", pa.string()),
-        ("eligible_tokens", pa.int32()),
-        ("aligned_tokens", pa.int32()),
-        ("unaligned_tokens", pa.int32()),
-        ("whitespace_only_count", pa.int32()),
-        ("cross_token_count", pa.int32()),
-        ("overlapping_count", pa.int32()),
-        ("multiword_token_count", pa.int32()),
-        ("missing_upos_count", pa.int32()),
-    ]
-)
 
 
 class ArtifactError(RuntimeError):
@@ -182,7 +147,6 @@ def inventory() -> dict[str, str]:
         "numpy",
         "pandas",
         "pyarrow",
-        "stanza",
         "reparo",
     )
     return {name: importlib.metadata.version(name) for name in packages}

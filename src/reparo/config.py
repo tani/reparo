@@ -47,8 +47,6 @@ def load_languages() -> list[dict[str, str]]:
         "glottocode",
         "mapping_basis",
         "mapping_note",
-        "stanza_lang",
-        "pos_supported",
         "wals_family",
         "wals_genus",
         "wals_macroarea",

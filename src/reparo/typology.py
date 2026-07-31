@@ -49,8 +49,9 @@ def prepare_wals(config: ResolvedConfig) -> dict[str, int]:
     if not metadata.exists():
         raise WalsError("missing WALS CLDF metadata")
     manifest = pd.DataFrame(config.languages)
+    mapped = manifest[manifest.wals_id.notna() & manifest.wals_id.ne("")]
     languages = pd.read_csv(WALS_ROOT / "cldf" / "languages.csv", dtype=str)
-    joined = manifest.merge(
+    joined = mapped.merge(
         languages, left_on="wals_id", right_on="ID", how="left", validate="one_to_one"
     )
     if (
@@ -76,7 +77,7 @@ def feature_values(config: ResolvedConfig, features: list[str]) -> pd.DataFrame:
         left_on="wals_id",
         right_on="ID",
         how="left",
-        validate="one_to_one",
+        validate="many_to_one",
     )
     selected["wals_match"] = selected.ID.notna()
     base = (

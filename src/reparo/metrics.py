@@ -10,7 +10,7 @@ import numpy as np
 import pandas as pd
 import pyarrow.parquet as pq
 
-from .artifacts import CURVE_SCHEMA, POS_AUDIT_SCHEMA, POS_LABEL_SCHEMA, SINGLE_SCHEMA, run_dir
+from .artifacts import CURVE_SCHEMA, SINGLE_SCHEMA, run_dir
 from .config import ResolvedConfig
 
 
@@ -31,9 +31,9 @@ def _read_shards(
     frames = []
     for path in paths:
         table = pq.read_table(path)
-        if table.schema != schema or (
-            table.num_rows and set(table.column("config_sha256").to_pylist()) != {config_sha256}
-        ):
+        if table.schema != schema or set(table.column("config_sha256").to_pylist()) != {
+            config_sha256
+        }:
             raise MetricsError(f"invalid shard: {path}")
         frames.append(table.to_pandas())
     return pd.concat(frames, ignore_index=True)
@@ -214,41 +214,6 @@ def paired_differences(
     return pd.DataFrame(rows)
 
 
-def pos_metrics(
-    directory: Path, single: pd.DataFrame, sentences: pd.DataFrame, config: ResolvedConfig
-) -> pd.DataFrame:
-    labels = _read_shards(directory / "pos", POS_LABEL_SCHEMA, config.sha256, "labels-")
-    audits = _read_shards(directory / "pos", POS_AUDIT_SCHEMA, config.sha256, "audit-")
-    keys = ["language", "flores_id", "token_index", "char_start", "char_end"]
-    joined = labels.merge(
-        single[keys + ["exact_match", "nll_bits"]],
-        on=keys,
-        how="inner",
-        validate="one_to_one",
-    )
-    if len(joined) != len(labels):
-        raise MetricsError("POS labels do not have matching single-token scores")
-    coverage = audits.groupby("language", as_index=False).agg(
-        eligible_tokens=("eligible_tokens", "sum"),
-        aligned_tokens=("aligned_tokens", "sum"),
-    )
-    denominators = sentences.groupby("language", as_index=False).agg(
-        scored_sentence_bytes=("sentence_bytes", "sum")
-    )
-    grouped = joined.groupby(["language", "upos", "group"], as_index=False).agg(
-        target_tokens=("token_index", "size"),
-        correct_tokens=("exact_match", "sum"),
-        nll_bits=("nll_bits", "sum"),
-    )
-    grouped = grouped.merge(coverage, on="language", how="left", validate="many_to_one")
-    grouped = grouped.merge(denominators, on="language", how="left", validate="many_to_one")
-    grouped["alignment_coverage"] = grouped.aligned_tokens / grouped.eligible_tokens
-    grouped["micro_em"] = grouped.correct_tokens / grouped.target_tokens
-    grouped["mean_nll_bits"] = grouped.nll_bits / grouped.target_tokens
-    grouped["nll_contribution_bits_per_byte"] = grouped.nll_bits / grouped.scored_sentence_bytes
-    return grouped
-
-
 def _validate_curves(curves: pd.DataFrame, expected_sentences: int) -> None:
     expected_pairs = 25
     if len(curves) != expected_sentences * expected_pairs:
@@ -275,7 +240,6 @@ def aggregate(run_id: str, config: ResolvedConfig) -> tuple[pd.DataFrame, pd.Dat
     sentences.to_parquet(out / "sentences.parquet", index=False)
     summary.to_csv(out / "languages.csv", index=False)
     summary.to_parquet(out / "languages.parquet", index=False)
-    pos_metrics(directory, single, sentences, config).to_csv(out / "pos.csv", index=False)
     ids = sentences[sentences.language == languages[0]].flores_id.tolist()
     indices = bootstrap_indices(ids, config, out / "bootstrap_indices.npy")
     paired_differences(sentences, curves, languages, indices).to_csv(

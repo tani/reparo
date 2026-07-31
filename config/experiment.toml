@@ -12,8 +12,6 @@ microbatch_max_positions = 524288
 single_shard_rows = 25
 bootstrap_samples = 2000
 bootstrap_seed = 20260729
-stanza_version = "1.14.0"
-stanza_resources_revision = "f2976f2de7509a59c964c23fccbda2ec5d0852e3"
 wals_url = "https://zenodo.org/records/21389919/files/cldf-datasets/wals-v2020.5.zip?download=1"
 wals_md5 = "10fa3a351ca94811b9a317ee435947b1"
 wals_doi = "10.5281/zenodo.21389919"

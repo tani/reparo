@@ -16,12 +16,12 @@ def _parser() -> argparse.ArgumentParser:
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("doctor")
     prepare = sub.add_parser("prepare")
-    prepare.add_argument("--resource", required=True, choices=("flores", "pos", "wals"))
+    prepare.add_argument("--resource", required=True, choices=("flores", "wals"))
     prepare.add_argument("--profile", choices=("phase1", "full"))
     prepare.add_argument("--limit", type=int)
     score = sub.add_parser("score")
     score.add_argument("--profile", required=True, choices=("phase1", "full"))
-    score.add_argument("--experiment", required=True, choices=("single", "curves", "pos"))
+    score.add_argument("--experiment", required=True, choices=("single", "curves"))
     score.add_argument("--run-id", required=True)
     score.add_argument("--limit", type=int)
     score.add_argument("--no-compile", action="store_true")
@@ -55,19 +55,6 @@ def _run_config(args: argparse.Namespace):
     return config, run
 
 
-def _single_rows(run_id: str, config: Any) -> dict[tuple[str, int], list[dict[str, Any]]]:
-    result: dict[tuple[str, int], list[dict[str, Any]]] = {}
-    for path in sorted((artifacts.run_dir(run_id) / "single").rglob("*.parquet")):
-        table = artifacts.read_validated_shard(path, artifacts.SINGLE_SCHEMA, config.sha256)
-        for row in table.to_pylist():
-            result.setdefault((row["language"], row["flores_id"]), []).append(row)
-    if not result:
-        raise artifacts.ArtifactError("single score shards are required before POS scoring")
-    for rows in result.values():
-        rows.sort(key=lambda row: row["token_index"])
-    return result
-
-
 def main(argv: list[str] | None = None) -> int:
     args = _parser().parse_args(argv)
     try:
@@ -86,7 +73,7 @@ def main(argv: list[str] | None = None) -> int:
                 print(json.dumps(prepare_wals(resolve("full")), sort_keys=True))
                 return 0
             if args.profile is None:
-                raise ConfigurationError("--profile is required for FLORES and POS preparation")
+                raise ConfigurationError("--profile is required for FLORES preparation")
             config = resolve(args.profile, args.limit)
             if args.resource == "flores":
                 from .flores import load_aligned
@@ -96,10 +83,6 @@ def main(argv: list[str] | None = None) -> int:
                     json.dumps({code: len(data) for code, data in datasets.items()}, sort_keys=True)
                 )
                 return 0
-            from .pos import prepare_resources
-
-            prepare_resources(config)
-            return 0
         if args.command == "score":
             if args.experiment == "single":
                 config = resolve(args.profile, args.limit, compile_enabled=not args.no_compile)
@@ -113,26 +96,18 @@ def main(argv: list[str] | None = None) -> int:
             from .flores import load_aligned
 
             datasets = load_aligned(config)
-            if args.experiment in ("single", "curves"):
-                if args.experiment == "curves":
-                    from .runtime import load_model
+            if args.experiment == "curves":
+                from .runtime import load_model
 
-                    model, tokenizer, provenance = load_model(
-                        config, compile_encoder=bool(run["compile_enabled"])
-                    )
-                from .scoring import write_experiment_shards
-
-                write_experiment_shards(
-                    model, tokenizer, datasets, args.run_id, config, args.experiment
+                model, tokenizer, provenance = load_model(
+                    config, compile_encoder=bool(run["compile_enabled"])
                 )
-                _sidecar(
-                    args.run_id, f"score-{args.experiment}", config, {"provenance": provenance}
-                )
-            else:
-                from .pos import score_pos
+            from .scoring import write_experiment_shards
 
-                score_pos(datasets, _single_rows(args.run_id, config), args.run_id, config)
-                _sidecar(args.run_id, "score-pos", config)
+            write_experiment_shards(
+                model, tokenizer, datasets, args.run_id, config, args.experiment
+            )
+            _sidecar(args.run_id, f"score-{args.experiment}", config, {"provenance": provenance})
             return 0
         config, run = _run_config(args)
         if args.command == "aggregate":
